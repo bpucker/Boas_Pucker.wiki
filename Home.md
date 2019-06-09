@@ -49,4 +49,6 @@ Alkhateeb, R., Rückert, C., Rupp, O., Pucker, B., Hublik, G., Wibberg, D., Nieh
 
 ## 2014
 
+Fust A., Hollmann B., **Pucker, B.**, Wollborn D., Tiemann J., Droste J., Brosda S., Blunk S., Riedl S., Bleckwehl T. (2014). The Transformers. From Carbon Dioxide to Biofuel. doi:[10.13140/RG.2.2.30504.98566](https://www.researchgate.net/publication/287330796_iGEM_Bielefeld-CeBiTec_2014).
+
 Stracke, R., Holtgräwe, D., Schneider, J., **Pucker, B.**, Sörensen, T.R., and Weisshaar, B. (2014). Genome-wide identification and characterisation of R2R3-MYB genes in sugar beet (Beta vulgaris). BMC Plant Biol. 14: 249. doi:[10.1186/s12870-014-0249-8](https://doi.org/10.1186/s12870-014-0249-8).
