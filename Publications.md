@@ -1,8 +1,12 @@
 # **Publications Boas Pucker**
 
-Friedrich, A., & Pucker, B. (2018). Peer-review as a teaching method. Working Paper der AG Forschendes Lernen in der dghd, 2, 2018. Carl von Ossietzky Universität Oldenburg. [full text](https://pub.uni-bielefeld.de/download/2920633/2920815)
+Whitford, C. M., Dymek, S., Kerkhoff, D., März, C., Schmidt, O., Edich, M., Droste, J., **Pucker, B.**, Rückert, C. and Kalinowski, J. (2018). Auxotrophy to Xeno-DNA: an exploration of combinatorial mechanisms for a high-fidelity biosafety system for synthetic biology applications. Journal of Biological Engineering, 12(1). doi:[10.1186/s13036-018-0105-8](https://rdcu.be/4u5u).
 
-Pucker, B., Holtgräwe, D., & Weisshaar, B. (2017). Consideration of non-canonical splice sites improves gene prediction on the Arabidopsis thaliana Niederzenz-1 genome sequence. BMC Research Notes, 10, 667. doi:[10.1186/s13104-017-2985-y](https://doi.org/10.1186/s13104-017-2985-y).
+Haak, M., Vinke, S., Keller, W., Droste, J., Rückert, C., Kalinowski, J., & **Pucker, B.** (2018). High Quality de novo Transcriptome Assembly of Croton tiglium. Frontiers in Molecular Biosciences, 5. doi:[10.3389/fmolb.2018.00062](https://doi.org/10.3389/fmolb.2018.00062).
+
+Friedrich, A., & **Pucker, B. **(2018). Peer-review as a teaching method. Working Paper der AG Forschendes Lernen in der dghd, 2, 2018. Carl von Ossietzky Universität Oldenburg. [full text](https://pub.uni-bielefeld.de/download/2920633/2920815)
+
+**Pucker, B.**, Holtgräwe, D., & Weisshaar, B. (2017). Consideration of non-canonical splice sites improves gene prediction on the Arabidopsis thaliana Niederzenz-1 genome sequence. BMC Research Notes, 10, 667. doi:[10.1186/s13104-017-2985-y](https://doi.org/10.1186/s13104-017-2985-y).
 
 
 Alkhateeb, R., Rückert, C., Rupp, O., Pucker, B., Hublik, G., Wibberg, D., Niehaus, K., Pühler, A., Vorhölter, F.J. (2017). Refined annotation of the complete genome of the phytopathogenic and xanthan producing Xanthomonas campestris pv. campestris strain B100 based on RNA sequence data. Journal of Biotechnology. doi:[10.1016/j.jbiotec.2017.05.009](https://doi.org/10.1016/j.jbiotec.2017.05.009).
