@@ -13,7 +13,7 @@ Whitford, C. M., Dymek, S., Kerkhoff, D., März, C., Schmidt, O., Edich, M., Dro
 
 Haak, M., Vinke, S., Keller, W., Droste, J., Rückert, C., Kalinowski, J., & **Pucker, B.** (2018). High Quality de novo Transcriptome Assembly of Croton tiglium. Frontiers in Molecular Biosciences, 5. doi:[10.3389/fmolb.2018.00062](https://doi.org/10.3389/fmolb.2018.00062).
 
-Friedrich, A., & **Pucker, B. **(2018). Peer-review as a teaching method. Working Paper der AG Forschendes Lernen in der dghd, 2, 2018. Carl von Ossietzky Universität Oldenburg. [full text](https://pub.uni-bielefeld.de/download/2920633/2920815)
+Friedrich, A. and **Pucker, B. **(2018). Peer-review as a teaching method. Working Paper der AG Forschendes Lernen in der dghd, 2, 2018. Carl von Ossietzky Universität Oldenburg. [full text](https://pub.uni-bielefeld.de/download/2920633/2920815)
 
 **Pucker, B.**, Holtgräwe, D., & Weisshaar, B. (2017). Consideration of non-canonical splice sites improves gene prediction on the Arabidopsis thaliana Niederzenz-1 genome sequence. BMC Research Notes, 10, 667. doi:[10.1186/s13104-017-2985-y](https://doi.org/10.1186/s13104-017-2985-y).
 
