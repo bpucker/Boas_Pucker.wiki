@@ -1,5 +1,11 @@
 # **Publications Boas Pucker**
 
+
+
+Schilbert, H.M., Pellegrinelli, V., Rodriguez-Cuenca, S., Vidal-Puig, A. & **Pucker, B.** (2018). Harnessing natural diversity to identify key amino acid residues in prolidase. bioRxiv 423475; doi:[10.1101/423475](https://doi.org/10.1101/423475).
+
+Brinkrolf, C., Henke, N. A., Ochel, L., **Pucker, B.**, Kruse, O., and Lutter, P. (2018). Modeling and Simulating the Aerobic Carbon Metabolism of a Green Microalga Using Petri Nets and New Concepts of VANESA. Journal of Integrative Bioinformatics 15. doi:[10.1515/jib-2018-0018](https://doi.org/10.1515/jib-2018-0018).
+
 Whitford, C. M., Dymek, S., Kerkhoff, D., März, C., Schmidt, O., Edich, M., Droste, J., **Pucker, B.**, Rückert, C. and Kalinowski, J. (2018). Auxotrophy to Xeno-DNA: an exploration of combinatorial mechanisms for a high-fidelity biosafety system for synthetic biology applications. Journal of Biological Engineering, 12(1). doi:[10.1186/s13036-018-0105-8](https://rdcu.be/4u5u).
 
 Haak, M., Vinke, S., Keller, W., Droste, J., Rückert, C., Kalinowski, J., & **Pucker, B.** (2018). High Quality de novo Transcriptome Assembly of Croton tiglium. Frontiers in Molecular Biosciences, 5. doi:[10.3389/fmolb.2018.00062](https://doi.org/10.3389/fmolb.2018.00062).
