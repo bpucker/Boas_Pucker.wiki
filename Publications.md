@@ -2,6 +2,10 @@
 
 
 
+**Pucker, B.**, Holtgraewe, D., Stadermann, K. B., Frey, K., Huettel, B., Reinhardt, R., & Weisshaar, B. (2019). A Chromosome-level Sequence Assembly Reveals the Structure of the Arabidopsis thaliana Nd-1 Genome and its Gene Set. PLOS ONE:e0216233. doi:[10.1371/journal.pone.0216233](https://doi.org/10.1371/journal.pone.0216233).
+
+Frey K., **Pucker, B.** (2019). Animal, fungi, and plant genome sequences harbour different non-canonical splice sites. bioRxiv 616565. doi:[10.1101/616565](https://www.biorxiv.org/content/10.1101/616565v1.full).
+
 **Pucker, B.** (2019). Mapping-based genome size estimation. bioRxiv. doi:[10.1101/607390](https://www.biorxiv.org/content/10.1101/607390v1.full).
 
 Baasner, J.-S., Howard, D., **Pucker, B.** (2019). Influence of neighboring small sequence variants on functional impact prediction. bioRxiv. doi:[10.1101/596718](https://www.biorxiv.org/content/10.1101/596718v1.full).
