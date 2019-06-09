@@ -1,6 +1,11 @@
 # **Publications Boas Pucker**
 
 
+
+**Pucker, B.** (2019). Mapping-based genome size estimation. bioRxiv. doi:[10.1101/607390](https://www.biorxiv.org/content/10.1101/607390v1.full).
+
+Baasner, J.-S., Howard, D., **Pucker, B.** (2019). Influence of neighboring small sequence variants on functional impact prediction. bioRxiv. doi:[10.1101/596718](https://www.biorxiv.org/content/10.1101/596718v1.full).
+
 **Pucker, B.** (2019). De novo Nd-1 genome assembly reveals genomic diversity of Arabidopsis thaliana and facilitates genome-wide non-canonical splice site analyses across plant species. Dissertation. DOI:[10.4119/unibi/2935794](https://pub.uni-bielefeld.de/download/2935794/2935982/Pucker_Dissertation.pdf).
 
 **Pucker, B.** and Brockington, S.F. (2018). Genome-wide analyses supported by RNA-Seq reveal non-canonical splice sites in plant genomes. BMC Genomics. 2018;19(1). doi:[10.1186/s12864-018-5360-z](https://doi.org/10.1186/s12864-018-5360-z).
