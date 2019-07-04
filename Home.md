@@ -39,7 +39,7 @@ Friedrich, A. and **Pucker, B.** (2018). Peer-review as a teaching method. Worki
 **Pucker, B.**, Holtgräwe, D., & Weisshaar, B. (2017). Consideration of non-canonical splice sites improves gene prediction on the Arabidopsis thaliana Niederzenz-1 genome sequence. BMC Research Notes, 10, 667. doi:[10.1186/s13104-017-2985-y](https://doi.org/10.1186/s13104-017-2985-y).
 
 
-Alkhateeb, R., Rückert, C., Rupp, O., Pucker, B., Hublik, G., Wibberg, D., Niehaus, K., Pühler, A., Vorhölter, F.J. (2017). Refined annotation of the complete genome of the phytopathogenic and xanthan producing Xanthomonas campestris pv. campestris strain B100 based on RNA sequence data. Journal of Biotechnology. doi:[10.1016/j.jbiotec.2017.05.009](https://doi.org/10.1016/j.jbiotec.2017.05.009).
+Alkhateeb, R., Rückert, C., Rupp, O., **Pucker, B.**, Hublik, G., Wibberg, D., Niehaus, K., Pühler, A., Vorhölter, F.J. (2017). Refined annotation of the complete genome of the phytopathogenic and xanthan producing Xanthomonas campestris pv. campestris strain B100 based on RNA sequence data. Journal of Biotechnology. doi:[10.1016/j.jbiotec.2017.05.009](https://doi.org/10.1016/j.jbiotec.2017.05.009).
 
 
 ## 2016
