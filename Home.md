@@ -2,6 +2,10 @@
 
 ## 2019
 
+Pucker, B., Rueckert, C., Stracke, R., Viehoever, P., Kalinowski, J., Weisshaar, B.. 25 years of propagation in suspension cell culture results in substantial alterations of the Arabidopsis thaliana genome. bioRxiv. 2019.doi:[10.1101/710624](https://doi.org/10.1101/710624).
+
+Busche, M., Pucker, B., Viehoever, P., Weisshaar, B., & Stracke, R. (2019). Genome sequencing of Musa acuminata Dwarf Cavendish reveals a chromosome arm duplication. bioRxiv. doi:[10.1101/691923](https://doi.org/10.1101/691923).
+
 Timoneda, A., Feng, T., Sheehan, H., Walker-Hale, N., **Pucker, B.**, Lopez-Nieves, S., Guo, R., Brockington, S. (2019). The evolution of betalain biosynthesis in Caryophyllales. New Phytologist. doi:[10.1111/nph.15980](https://doi.org/10.1111/nph.15980).
 
 **Pucker, B.** Schilbert, H.M., Schumacher, S.F. (2019). Integrating Molecular Biology and Bioinformatics Education. Journal of Integrative Bioinformatics. doi:[10.1515/jib-2019-0005](https://doi.org/10.1515/jib-2019-0005).
