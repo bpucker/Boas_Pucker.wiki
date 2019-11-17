@@ -2,9 +2,10 @@
 
 ## 2019
 
-Pucker, B., Rueckert, C., Stracke, R., Viehoever, P., Kalinowski, J., Weisshaar, B.. 25 years of propagation in suspension cell culture results in substantial alterations of the Arabidopsis thaliana genome. bioRxiv. 2019.doi:[10.1101/710624](https://doi.org/10.1101/710624).
+Busche, M.+, **Pucker, B.+**, Viehoever, P., Weisshaar, B., & Stracke, R. (2019). Genome Sequencing of Musa acuminata Dwarf Cavendish Reveals a Duplication of a Large Segment of Chromosome 2. G3: Genes|Genomes|Genetics. 2019.doi:[10.1534/g3.119.400847](https://doi.org/10.1534/g3.119.400847).
++ authors contributed equally
 
-Busche, M., Pucker, B., Viehoever, P., Weisshaar, B., & Stracke, R. (2019). Genome sequencing of Musa acuminata Dwarf Cavendish reveals a chromosome arm duplication. bioRxiv. doi:[10.1101/691923](https://doi.org/10.1101/691923).
+**Pucker, B.**, Rückert, C., Stracke, R., Viehöver, P., Kalinowski, J., Weisshaar, B.. 25 years of propagation in suspension cell culture results in substantial alterations of the Arabidopsis thaliana genome. bioRxiv. 2019.doi:[10.1101/710624](https://doi.org/10.1101/710624).
 
 Timoneda, A., Feng, T., Sheehan, H., Walker-Hale, N., **Pucker, B.**, Lopez-Nieves, S., Guo, R., Brockington, S. (2019). The evolution of betalain biosynthesis in Caryophyllales. New Phytologist. doi:[10.1111/nph.15980](https://doi.org/10.1111/nph.15980).
 
