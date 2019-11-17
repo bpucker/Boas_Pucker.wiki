@@ -2,11 +2,11 @@
 
 ## 2019
 
-Busche, M.+, **Pucker, B.+**, Viehoever, P., Weisshaar, B., & Stracke, R. (2019). Genome Sequencing of Musa acuminata Dwarf Cavendish Reveals a Duplication of a Large Segment of Chromosome 2. G3: Genes|Genomes|Genetics. 2019.doi:[10.1534/g3.119.400847](https://doi.org/10.1534/g3.119.400847).
+Busche, M.+, **Pucker, B.+**, Viehoever, P., Weisshaar, B., & Stracke, R. (2019). Genome Sequencing of _Musa acuminata_ Dwarf Cavendish Reveals a Duplication of a Large Segment of Chromosome 2. G3: Genes|Genomes|Genetics. 2019.doi:[10.1534/g3.119.400847](https://doi.org/10.1534/g3.119.400847).
 
 \+ authors contributed equally
 
-**Pucker, B.**, Rückert, C., Stracke, R., Viehöver, P., Kalinowski, J., Weisshaar, B.. 25 years of propagation in suspension cell culture results in substantial alterations of the Arabidopsis thaliana genome. bioRxiv. 2019.doi:[10.1101/710624](https://doi.org/10.1101/710624).
+**Pucker, B.**, Rückert, C., Stracke, R., Viehöver, P., Kalinowski, J., Weisshaar, B.. 25 years of propagation in suspension cell culture results in substantial alterations of the _Arabidopsis thaliana_ genome. bioRxiv. 2019.doi:[10.1101/710624](https://doi.org/10.1101/710624).
 
 Timoneda, A., Feng, T., Sheehan, H., Walker-Hale, N., **Pucker, B.**, Lopez-Nieves, S., Guo, R., Brockington, S. (2019). The evolution of betalain biosynthesis in Caryophyllales. New Phytologist. doi:[10.1111/nph.15980](https://doi.org/10.1111/nph.15980).
 
@@ -14,15 +14,15 @@ Timoneda, A., Feng, T., Sheehan, H., Walker-Hale, N., **Pucker, B.**, Lopez-Niev
 
 **Pucker, B.**, Feng, T., Brockington, S. (2019). Next generation sequencing to investigate genomic diversity in Caryophyllales. bioRxiv 646133; doi:[10.1101/646133](https://www.biorxiv.org/content/10.1101/646133v1.full).
 
-**Pucker, B.**, Holtgraewe, D., Stadermann, K. B., Frey, K., Huettel, B., Reinhardt, R., & Weisshaar, B. (2019). A Chromosome-level Sequence Assembly Reveals the Structure of the Arabidopsis thaliana Nd-1 Genome and its Gene Set. PLOS ONE:e0216233. doi:[10.1371/journal.pone.0216233](https://doi.org/10.1371/journal.pone.0216233).
+**Pucker, B.**, Holtgräwe, D., Stadermann, K. B., Frey, K., Hüttel, B., Reinhardt, R., & Weisshaar, B. (2019). A Chromosome-level Sequence Assembly Reveals the Structure of the _Arabidopsis thaliana_ Nd-1 Genome and its Gene Set. PLOS ONE:e0216233. doi:[10.1371/journal.pone.0216233](https://doi.org/10.1371/journal.pone.0216233).
 
-Frey K., **Pucker, B.** (2019). Animal, fungi, and plant genome sequences harbour different non-canonical splice sites. bioRxiv 616565. doi:[10.1101/616565](https://www.biorxiv.org/content/10.1101/616565v1.full).
+Frey K., **Pucker, B.** (2019). Animal, fungi, and plant genome sequences harbour different non-canonical splice sites. bioRxiv 616565. doi:[10.1101/616565](https://www.biorxiv.org/content/10.1101/616565v2.full).
 
 **Pucker, B.** (2019). Mapping-based genome size estimation. bioRxiv. doi:[10.1101/607390](https://www.biorxiv.org/content/10.1101/607390v1.full).
 
-Baasner, J.-S., Howard, D., **Pucker, B.** (2019). Influence of neighboring small sequence variants on functional impact prediction. bioRxiv. doi:[10.1101/596718](https://www.biorxiv.org/content/10.1101/596718v1.full).
+Baasner, J.-S., Howard, D., **Pucker, B.** (2019). Influence of neighboring small sequence variants on functional impact prediction. bioRxiv. doi:[10.1101/596718](https://www.biorxiv.org/content/10.1101/596718v2.full).
 
-**Pucker, B.** (2019). De novo Nd-1 genome assembly reveals genomic diversity of Arabidopsis thaliana and facilitates genome-wide non-canonical splice site analyses across plant species. Dissertation. DOI:[10.4119/unibi/2935794](https://pub.uni-bielefeld.de/download/2935794/2935982/Pucker_Dissertation.pdf).
+**Pucker, B.** (2019). _De novo_ Nd-1 genome assembly reveals genomic diversity of _Arabidopsis thaliana_ and facilitates genome-wide non-canonical splice site analyses across plant species. Dissertation. DOI:[10.4119/unibi/2935794](https://pub.uni-bielefeld.de/download/2935794/2935982/Pucker_Dissertation.pdf).
 
 **Pucker, B.** and Brockington, S.F. (2018). Genome-wide analyses supported by RNA-Seq reveal non-canonical splice sites in plant genomes. BMC Genomics. 2018;19(1). doi:[10.1186/s12864-018-5360-z](https://doi.org/10.1186/s12864-018-5360-z).
 
@@ -35,22 +35,22 @@ Brinkrolf, C., Henke, N. A., Ochel, L., **Pucker, B.**, Kruse, O., and Lutter, P
 
 Whitford, C. M., Dymek, S., Kerkhoff, D., März, C., Schmidt, O., Edich, M., Droste, J., **Pucker, B.**, Rückert, C. and Kalinowski, J. (2018). Auxotrophy to Xeno-DNA: an exploration of combinatorial mechanisms for a high-fidelity biosafety system for synthetic biology applications. Journal of Biological Engineering, 12(1). doi:[10.1186/s13036-018-0105-8](https://rdcu.be/4u5u).
 
-Haak, M., Vinke, S., Keller, W., Droste, J., Rückert, C., Kalinowski, J., & **Pucker, B.** (2018). High Quality de novo Transcriptome Assembly of Croton tiglium. Frontiers in Molecular Biosciences, 5. doi:[10.3389/fmolb.2018.00062](https://doi.org/10.3389/fmolb.2018.00062).
+Haak, M., Vinke, S., Keller, W., Droste, J., Rückert, C., Kalinowski, J., & **Pucker, B.** (2018). High Quality _de novo_ Transcriptome Assembly of _Croton tiglium_. Frontiers in Molecular Biosciences, 5. doi:[10.3389/fmolb.2018.00062](https://doi.org/10.3389/fmolb.2018.00062).
 
 Friedrich, A. and **Pucker, B.** (2018). Peer-review as a teaching method. Working Paper der AG Forschendes Lernen in der dghd, 2, 2018. Carl von Ossietzky Universität Oldenburg. [full text](https://pub.uni-bielefeld.de/download/2920633/2920815)
 
 
 ## 2017
 
-**Pucker, B.**, Holtgräwe, D., & Weisshaar, B. (2017). Consideration of non-canonical splice sites improves gene prediction on the Arabidopsis thaliana Niederzenz-1 genome sequence. BMC Research Notes, 10, 667. doi:[10.1186/s13104-017-2985-y](https://doi.org/10.1186/s13104-017-2985-y).
+**Pucker, B.**, Holtgräwe, D., & Weisshaar, B. (2017). Consideration of non-canonical splice sites improves gene prediction on the _Arabidopsis thaliana_ Niederzenz-1 genome sequence. BMC Research Notes, 10, 667. doi:[10.1186/s13104-017-2985-y](https://doi.org/10.1186/s13104-017-2985-y).
 
 
-Alkhateeb, R., Rückert, C., Rupp, O., **Pucker, B.**, Hublik, G., Wibberg, D., Niehaus, K., Pühler, A., Vorhölter, F.J. (2017). Refined annotation of the complete genome of the phytopathogenic and xanthan producing Xanthomonas campestris pv. campestris strain B100 based on RNA sequence data. Journal of Biotechnology. doi:[10.1016/j.jbiotec.2017.05.009](https://doi.org/10.1016/j.jbiotec.2017.05.009).
+Alkhateeb, R., Rückert, C., Rupp, O., **Pucker, B.**, Hublik, G., Wibberg, D., Niehaus, K., Pühler, A., Vorhölter, F.J. (2017). Refined annotation of the complete genome of the phytopathogenic and xanthan producing _Xanthomonas campestris_ pv. campestris strain B100 based on RNA sequence data. Journal of Biotechnology. doi:[10.1016/j.jbiotec.2017.05.009](https://doi.org/10.1016/j.jbiotec.2017.05.009).
 
 
 ## 2016
 
-**Pucker, B.**, Holtgräwe, D., Rosleff Sörensen, T., Stracke, R., Viehöver, P., and Weisshaar, B. (2016). A de novo Genome Sequence Assembly of the Arabidopsis thaliana Accession Niederzenz-1 Displays Presence/Absence Variation and Strong Synteny. PloS-ONE 11:e0164321. doi:[10.1371/journal.pone.0164321](https://doi.org/10.1371/journal.pone.0164321).
+**Pucker, B.**, Holtgräwe, D., Rosleff Sörensen, T., Stracke, R., Viehöver, P., and Weisshaar, B. (2016). A _de novo_ Genome Sequence Assembly of the _Arabidopsis thaliana_ Accession Niederzenz-1 Displays Presence/Absence Variation and Strong Synteny. PloS-ONE 11:e0164321. doi:[10.1371/journal.pone.0164321](https://doi.org/10.1371/journal.pone.0164321).
 
 
 ## 2014
