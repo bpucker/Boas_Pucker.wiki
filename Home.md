@@ -6,6 +6,13 @@ Busche, M.+, **Pucker, B.+**, Viehoever, P., Weisshaar, B., & Stracke, R. (2019)
 
 \+ authors contributed equally
 
+
+**Pucker B.** & Schilbert H. Genomics and Transcriptomics Advance in Plant Sciences. Molecular Approaches in Plant Biology and Environmental Challenges. Springer. 2019. ISBN 978-981-15-0690-1. doi:[10.1007/978-981-15-0690-1](https://www.springer.com/gp/book/9789811506895).
+
+
+Sheehan, H., Feng, T., Walker-Hale, N., Lopez-Nieves, S., **Pucker, B.**, Guo, R., Yim, W. C., Badgami, R., Timoneda, A., Zhao, L., Tiley, H., Copetti, D., Sanderson, M. J., Cushman, J. C., Moore, M. J., Smith, S. A., Brockington, S. F. Evolution of L-DOPA 4,5-dioxygenase activity allows for recurrent specialisation to betalain pigmentation in Caryophyllales. New Phytologist. 2019. doi:[10.1111/nph.16089](https://doi.org/10.1111/nph.16089).
+
+
 **Pucker, B.**, Rückert, C., Stracke, R., Viehöver, P., Kalinowski, J., Weisshaar, B.. 25 years of propagation in suspension cell culture results in substantial alterations of the _Arabidopsis thaliana_ genome. bioRxiv. 2019.doi:[10.1101/710624](https://doi.org/10.1101/710624).
 
 Timoneda, A., Feng, T., Sheehan, H., Walker-Hale, N., **Pucker, B.**, Lopez-Nieves, S., Guo, R., Brockington, S. (2019). The evolution of betalain biosynthesis in Caryophyllales. New Phytologist. doi:[10.1111/nph.15980](https://doi.org/10.1111/nph.15980).
