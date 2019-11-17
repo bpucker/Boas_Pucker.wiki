@@ -3,7 +3,7 @@
 ## 2019
 
 Busche, M.+, **Pucker, B.+**, Viehoever, P., Weisshaar, B., & Stracke, R. (2019). Genome Sequencing of Musa acuminata Dwarf Cavendish Reveals a Duplication of a Large Segment of Chromosome 2. G3: Genes|Genomes|Genetics. 2019.doi:[10.1534/g3.119.400847](https://doi.org/10.1534/g3.119.400847).
-+ authors contributed equally
+\+ authors contributed equally
 
 **Pucker, B.**, Rückert, C., Stracke, R., Viehöver, P., Kalinowski, J., Weisshaar, B.. 25 years of propagation in suspension cell culture results in substantial alterations of the Arabidopsis thaliana genome. bioRxiv. 2019.doi:[10.1101/710624](https://doi.org/10.1101/710624).
 
