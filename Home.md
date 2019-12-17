@@ -2,6 +2,9 @@
 
 ## 2019
 
+Holtgraewe, D., Rosleff Soerensen, T., Hausmann, L., Pucker, B., Viehoever, P., Toepfer, R., Weisshaar, B. (2019). A Partially Phase-Separated Genome Sequence Assembly of the Vitis Rootstock 'Börner' (Vitis riparia x Vitis cinerea) and its Exploitation for Marker Development and Targeted Mapping. bioRxiv 854687. doi: [10.1101/854687](https://doi.org/10.1101/854687). 
+
+
 Busche, M.+, **Pucker, B.+**, Viehoever, P., Weisshaar, B., & Stracke, R. (2019). Genome Sequencing of _Musa acuminata_ Dwarf Cavendish Reveals a Duplication of a Large Segment of Chromosome 2. G3: Genes|Genomes|Genetics. 2019.doi:[10.1534/g3.119.400847](https://doi.org/10.1534/g3.119.400847).
 
 \+ authors contributed equally
