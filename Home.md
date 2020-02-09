@@ -1,13 +1,25 @@
 # **Publications Boas Pucker**
 
-## 2019
 
-Holtgraewe, D., Rosleff Soerensen, T., Hausmann, L., Pucker, B., Viehoever, P., Toepfer, R., Weisshaar, B. (2019). A Partially Phase-Separated Genome Sequence Assembly of the Vitis Rootstock 'Börner' (Vitis riparia x Vitis cinerea) and its Exploitation for Marker Development and Targeted Mapping. bioRxiv 854687. doi: [10.1101/854687](https://doi.org/10.1101/854687). 
+## 2020
+
+**Pucker B.**, Pandey A., Weisshaar B. and Stracke R. (2020). The R2R3-MYB gene family in banana (Musa acuminata): genome-wide identification, classification and expression patterns. bioRxiv 2020.02.03.932046. doi:[10.1101/2020.02.03.932046](https://www.biorxiv.org/content/10.1101/2020.02.03.932046v1.full).
+
+
+Siadjeu C.+, **Pucker B.+**, Viehoever P., Albach D. and Weisshaar B. (2020). High contiguity de novo genome sequence assembly of Trifoliate yam (Dioscorea dumetorum) using long read sequencing. bioRxiv 2020.01.31.928630. doi:[10.1101/2020.01.31.928630](https://www.biorxiv.org/content/10.1101/2020.01.31.928630v2.full).
+
+\+ authors contributed equally
 
 
 Busche, M.+, **Pucker, B.+**, Viehoever, P., Weisshaar, B., & Stracke, R. (2019). Genome Sequencing of _Musa acuminata_ Dwarf Cavendish Reveals a Duplication of a Large Segment of Chromosome 2. G3: Genes|Genomes|Genetics. 2019.doi:[10.1534/g3.119.400847](https://doi.org/10.1534/g3.119.400847).
 
 \+ authors contributed equally
+
+
+
+## 2019
+
+Holtgraewe, D., Rosleff Soerensen, T., Hausmann, L., Pucker, B., Viehoever, P., Toepfer, R., Weisshaar, B. (2019). A Partially Phase-Separated Genome Sequence Assembly of the Vitis Rootstock 'Börner' (Vitis riparia x Vitis cinerea) and its Exploitation for Marker Development and Targeted Mapping. bioRxiv 854687. doi: [10.1101/854687](https://doi.org/10.1101/854687). 
 
 
 **Pucker B.** & Schilbert H. Genomics and Transcriptomics Advance in Plant Sciences. Molecular Approaches in Plant Biology and Environmental Challenges. Springer. 2019. ISBN 978-981-15-0690-1. doi:[10.1007/978-981-15-0690-1](https://www.springer.com/gp/book/9789811506895).
@@ -16,13 +28,13 @@ Busche, M.+, **Pucker, B.+**, Viehoever, P., Weisshaar, B., & Stracke, R. (2019)
 Sheehan, H., Feng, T., Walker-Hale, N., Lopez-Nieves, S., **Pucker, B.**, Guo, R., Yim, W. C., Badgami, R., Timoneda, A., Zhao, L., Tiley, H., Copetti, D., Sanderson, M. J., Cushman, J. C., Moore, M. J., Smith, S. A., Brockington, S. F. Evolution of L-DOPA 4,5-dioxygenase activity allows for recurrent specialisation to betalain pigmentation in Caryophyllales. New Phytologist. 2019. doi:[10.1111/nph.16089](https://doi.org/10.1111/nph.16089).
 
 
-**Pucker, B.**, Rückert, C., Stracke, R., Viehöver, P., Kalinowski, J., Weisshaar, B.. 25 years of propagation in suspension cell culture results in substantial alterations of the _Arabidopsis thaliana_ genome. bioRxiv. 2019.doi:[10.1101/710624](https://doi.org/10.1101/710624).
+**Pucker, B.**, Rückert, C., Stracke, R., Viehöver, P., Kalinowski, J., Weisshaar, B.. 25 years of propagation in suspension cell culture results in substantial alterations of the _Arabidopsis thaliana_ genome. bioRxiv. 2019.doi:[10.3390/genes10090671](https://www.mdpi.com/2073-4425/10/9/671).
 
 Timoneda, A., Feng, T., Sheehan, H., Walker-Hale, N., **Pucker, B.**, Lopez-Nieves, S., Guo, R., Brockington, S. (2019). The evolution of betalain biosynthesis in Caryophyllales. New Phytologist. doi:[10.1111/nph.15980](https://doi.org/10.1111/nph.15980).
 
 **Pucker, B.** Schilbert, H.M., Schumacher, S.F. (2019). Integrating Molecular Biology and Bioinformatics Education. Journal of Integrative Bioinformatics. doi:[10.1515/jib-2019-0005](https://doi.org/10.1515/jib-2019-0005).
 
-**Pucker, B.**, Feng, T., Brockington, S. (2019). Next generation sequencing to investigate genomic diversity in Caryophyllales. bioRxiv 646133; doi:[10.1101/646133](https://www.biorxiv.org/content/10.1101/646133v1.full).
+**Pucker, B.**, Feng, T., Brockington, S. (2019). Next generation sequencing to investigate genomic diversity in Caryophyllales. bioRxiv 646133; doi:[10.1101/646133](https://www.biorxiv.org/content/10.1101/646133v2.full).
 
 **Pucker, B.**, Holtgräwe, D., Stadermann, K. B., Frey, K., Hüttel, B., Reinhardt, R., & Weisshaar, B. (2019). A Chromosome-level Sequence Assembly Reveals the Structure of the _Arabidopsis thaliana_ Nd-1 Genome and its Gene Set. PLOS ONE:e0216233. doi:[10.1371/journal.pone.0216233](https://doi.org/10.1371/journal.pone.0216233).
 
