@@ -19,7 +19,7 @@ Busche, M.+, **Pucker, B.+**, Viehoever, P., Weisshaar, B., & Stracke, R. (2019)
 
 ## 2019
 
-Holtgraewe, D., Rosleff Soerensen, T., Hausmann, L., Pucker, B., Viehoever, P., Toepfer, R., Weisshaar, B. (2019). A Partially Phase-Separated Genome Sequence Assembly of the Vitis Rootstock 'Börner' (Vitis riparia x Vitis cinerea) and its Exploitation for Marker Development and Targeted Mapping. bioRxiv 854687. doi: [10.1101/854687](https://doi.org/10.1101/854687). 
+Holtgraewe, D., Rosleff Soerensen, T., Hausmann, L., **Pucker, B.**, Viehoever, P., Toepfer, R., Weisshaar, B. (2019). A Partially Phase-Separated Genome Sequence Assembly of the Vitis Rootstock 'Börner' (Vitis riparia x Vitis cinerea) and its Exploitation for Marker Development and Targeted Mapping. bioRxiv 854687. doi: [10.1101/854687](https://doi.org/10.1101/854687). 
 
 
 **Pucker B.** & Schilbert H. Genomics and Transcriptomics Advance in Plant Sciences. Molecular Approaches in Plant Biology and Environmental Challenges. Springer. 2019. ISBN 978-981-15-0690-1. doi:[10.1007/978-981-15-0690-1](https://www.springer.com/gp/book/9789811506895).
