@@ -3,16 +3,16 @@
 
 ## 2020
 
-Schilbert H. M., Rempel A. and Pucker, B. (2020). Comparison of read mapping and variant calling tools for the analysis of plant NGS data. Plants. doi:[10.3390/plants9040439](https://www.mdpi.com/2223-7747/9/4/439).
+Schilbert H. M., Rempel A. and **Pucker, B.** (2020). Comparison of read mapping and variant calling tools for the analysis of plant NGS data. Plants. doi:[10.3390/plants9040439](https://www.mdpi.com/2223-7747/9/4/439).
 
 
-Frey K. & Pucker, B. (2020). Animal, fungi, and plant genome sequences harbour different non-canonical splice sites. Cells. doi:[10.3390/cells9020458](https://www.mdpi.com/2073-4409/9/2/458).
+Frey K. & **Pucker, B.** (2020). Animal, fungi, and plant genome sequences harbour different non-canonical splice sites. Cells. doi:[10.3390/cells9020458](https://www.mdpi.com/2073-4409/9/2/458).
 
 
-Holtgräwe, D., Rosleff Sörensen, T., Hausmann, L., Pucker, B., Viehöver, P., Töpfer, R., Weisshaar, B. (2020). A Partially Phase-Separated Genome Sequence Assembly of the Vitis Rootstock 'Börner' (Vitis riparia x Vitis cinerea) and its Exploitation for Marker Development and Targeted Mapping. Front. Plant Sci. doi:[10.3389/fpls.2020.00156](https://doi.org/10.3389/fpls.2020.00156).
+Holtgräwe, D., Rosleff Sörensen, T., Hausmann, L., **Pucker, B.**, Viehöver, P., Töpfer, R., Weisshaar, B. (2020). A Partially Phase-Separated Genome Sequence Assembly of the Vitis Rootstock 'Börner' (Vitis riparia x Vitis cinerea) and its Exploitation for Marker Development and Targeted Mapping. Front. Plant Sci. doi:[10.3389/fpls.2020.00156](https://doi.org/10.3389/fpls.2020.00156).
 
 
-Frey, K.*, Hafner, A.* and Pucker B. (2020). The Reuse of Public Datasets in the Life Sciences: Potential Risks and Rewards. doi:[10.20944/preprints202002.0146.v1](https://www.preprints.org/manuscript/202002.0146/v1)
+Frey, K.*, Hafner, A.* and **Pucker B.** (2020). The Reuse of Public Datasets in the Life Sciences: Potential Risks and Rewards. doi:[10.20944/preprints202002.0146.v1](https://www.preprints.org/manuscript/202002.0146/v1)
 
 
 **Pucker B.**, Pandey A., Weisshaar B. and Stracke R. (2020). The R2R3-MYB gene family in banana (Musa acuminata): genome-wide identification, classification and expression patterns. bioRxiv 2020.02.03.932046. doi:[10.1101/2020.02.03.932046](https://www.biorxiv.org/content/10.1101/2020.02.03.932046v1.full).
