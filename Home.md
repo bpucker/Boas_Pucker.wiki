@@ -3,6 +3,15 @@
 
 ## 2020
 
+**Pucker, B.**, Reiher, F. and Schilbert, H. S. Automatic identification of players in the flavonoid biosynthesis with application on the biomedicinal plant Croton tiglium. bioRxiv 2020.06.27.175067; doi:[10.1101/2020.06.27.175067](https://www.biorxiv.org/content/10.1101/2020.06.27.175067v1).
+
+
+Choi, J., Lee, T., Cho, J., Servante, E., **Pucker, B.**, Summers, W., et al. The negative regulator SMAX1 controls mycorrhizal symbiosis and strigolactone biosynthesis in rice. Nature Communications 11, 2114 (2020). doi:[10.1038/s41467-020-16021-1](https://www.nature.com/articles/s41467-020-16021-1).
+
+
+Frey, K., Weisshaar, B. and **Pucker, B.** (2020). Reference-based QUantification Of gene Dispensability (QUOD). bioRxiv. doi:[10.1101/2020.04.28.065714](https://doi.org/10.1101/2020.04.28.065714).
+
+
 Schilbert H. M., Rempel A. and **Pucker, B.** (2020). Comparison of read mapping and variant calling tools for the analysis of plant NGS data. Plants. doi:[10.3390/plants9040439](https://www.mdpi.com/2223-7747/9/4/439).
 
 
