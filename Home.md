@@ -11,7 +11,7 @@ Xu B., Taylor L., **Pucker B.**, Feng T., Glover B. J. and Brockington S. (2020)
 
 **Pucker B.**, Pandey A., Weisshaar B. and Stracke R. (2020). The R2R3-MYB gene family in banana (Musa acuminata): genome-wide identification, classification and expression patterns. PLOS ONE 15(10): e0239275. doi:[10.1371/journal.pone.0239275](https://doi.org/10.1371/journal.pone.0239275).
 
-**Pucker, B.**, Reiher, F. and Schilbert, H. S. Automatic identification of players in the flavonoid biosynthesis with application on the biomedicinal plant Croton tiglium. bioRxiv 2020.06.27.175067; doi:[10.1101/2020.06.27.175067](https://www.biorxiv.org/content/10.1101/2020.06.27.175067v1).
+**Pucker, B.**, Reiher, F. and Schilbert, H. S. Automatic identification of players in the flavonoid biosynthesis with application on the biomedicinal plant Croton tiglium. Plants 2020, 9, 1103. doi:[10.3390/plants9091103](https://www.mdpi.com/2223-7747/9/9/1103/htm).
 
 
 Choi, J., Lee, T., Cho, J., Servante, E., **Pucker, B.**, Summers, W., et al. The negative regulator SMAX1 controls mycorrhizal symbiosis and strigolactone biosynthesis in rice. Nature Communications 11, 2114 (2020). doi:[10.1038/s41467-020-16021-1](https://www.nature.com/articles/s41467-020-16021-1).
