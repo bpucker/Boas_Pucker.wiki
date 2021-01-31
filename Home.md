@@ -3,6 +3,14 @@
 
 ## 2020
 
+**Pucker B.**, Schwandner A., Becker S., Hausmann L., Viehöver P., Töpfer R., Weisshaar B., Holtgräwe D. (2020). RNA-Seq Time Series of Vitis vinifera Bud Development Reveals Correlation of Expression Patterns with the Local Temperature Profile. Plants 2020, 9(11), 1548; doi:[10.3390/plants9111548](https://www.mdpi.com/2223-7747/9/11/1548/htm).
+
+Xu B., Taylor L., **Pucker B.**, Feng T., Glover B. J. and Brockington S. (2020). The land plant-specific MIXTA-MYB lineage is implicated in the early evolution of the plant cuticle and the colonization of land. New Phytologist. doi:[10.1111/nph.16997](https://doi.org/10.1111/nph.16997).
+
+**Pucker B.** and Brockington S. (2020). Pitaya transcriptome assemblies and investigation of transcript abundances. Bielefeld University. doi: [10.4119/unibi/2946374](https://pub.uni-bielefeld.de/record/2946374).
+
+**Pucker B.**, Pandey A., Weisshaar B. and Stracke R. (2020). The R2R3-MYB gene family in banana (Musa acuminata): genome-wide identification, classification and expression patterns. PLOS ONE 15(10): e0239275. doi:[10.1371/journal.pone.0239275](https://doi.org/10.1371/journal.pone.0239275).
+
 **Pucker, B.**, Reiher, F. and Schilbert, H. S. Automatic identification of players in the flavonoid biosynthesis with application on the biomedicinal plant Croton tiglium. bioRxiv 2020.06.27.175067; doi:[10.1101/2020.06.27.175067](https://www.biorxiv.org/content/10.1101/2020.06.27.175067v1).
 
 
@@ -21,10 +29,7 @@ Frey K. & **Pucker, B.** (2020). Animal, fungi, and plant genome sequences harbo
 Holtgräwe, D., Rosleff Sörensen, T., Hausmann, L., **Pucker, B.**, Viehöver, P., Töpfer, R., Weisshaar, B. (2020). A Partially Phase-Separated Genome Sequence Assembly of the Vitis Rootstock 'Börner' (Vitis riparia x Vitis cinerea) and its Exploitation for Marker Development and Targeted Mapping. Front. Plant Sci. doi:[10.3389/fpls.2020.00156](https://doi.org/10.3389/fpls.2020.00156).
 
 
-Frey, K.*, Hafner, A.* and **Pucker B.** (2020). The Reuse of Public Datasets in the Life Sciences: Potential Risks and Rewards. doi:[10.20944/preprints202002.0146.v1](https://www.preprints.org/manuscript/202002.0146/v1)
-
-
-**Pucker B.**, Pandey A., Weisshaar B. and Stracke R. (2020). The R2R3-MYB gene family in banana (Musa acuminata): genome-wide identification, classification and expression patterns. bioRxiv 2020.02.03.932046. doi:[10.1101/2020.02.03.932046](https://www.biorxiv.org/content/10.1101/2020.02.03.932046v1.full).
+Frey, K.*, Hafner, A.* and **Pucker B.** (2020). The Reuse of Public Datasets in the Life Sciences: Potential Risks and Rewards.  PeerJ 8:e9954. doi: [10.7717/peerj.9954](https://doi.org/10.7717/peerj.9954)
 
 
 Siadjeu C.+, **Pucker B.+**, Viehoever P., Albach D. and Weisshaar B. (2020). High contiguity de novo genome sequence assembly of Trifoliate yam (Dioscorea dumetorum) using long read sequencing. Genes. doi:[10.3390/genes11030274](https://www.mdpi.com/2073-4425/11/3/274/htm).
