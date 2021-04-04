@@ -3,13 +3,13 @@
 
 ## 2021 ##
 
-Naik, J., Rajput, R., **Pucker, B.**, Stracke, R. and Pandey, A. The R2R3-MYB transcription factor MtMYB134 orchestrates flavonol biosynthesis in Medicago truncatula. Plant Mol Biol (2021). doi:10.1007/s11103-021-01135-x
+Naik, J., Rajput, R., **Pucker, B.**, Stracke, R. and Pandey, A. The R2R3-MYB transcription factor MtMYB134 orchestrates flavonol biosynthesis in Medicago truncatula. Plant Mol Biol (2021). doi:[10.1007/s11103-021-01135-x](https://doi.org/10.1007/s11103-021-01135-x)
 
 
-**Pucker, B.#**, Kleinbölting, N.# and Weisshaar, B. (2021). Large scale genomic rearrangements in selected Arabidopsis thaliana T-DNA lines are caused by T-DNA insertion mutagenesis. doi: 10.1101/2021.03.03.433755
+**Pucker, B.#**, Kleinbölting, N.# and Weisshaar, B. (2021). Large scale genomic rearrangements in selected Arabidopsis thaliana T-DNA lines are caused by T-DNA insertion mutagenesis. doi:[10.1101/2021.03.03.433755](https://www.biorxiv.org/content/10.1101/2021.03.03.433755v2.full)
 
 
-Sielemann, K., Weisshaar, B. and **Pucker, B.** (2020). Reference-based QUantification Of gene Dispensability (QUOD). bioRxiv. doi:[10.1101/2020.04.28.065714](https://doi.org/10.1101/2020.04.28.065714).
+Sielemann, K., Weisshaar, B. and **Pucker, B.** (2020). Reference-based QUantification Of gene Dispensability (QUOD). Plant Methods 17, 18. doi:[10.1186/s13007-021-00718-5](https://doi.org/10.1186/s13007-021-00718-5).
 
 
 Xu B., Taylor L., **Pucker B.**, Feng T., Glover B. J. and Brockington S. (2020). The land plant-specific MIXTA-MYB lineage is implicated in the early evolution of the plant cuticle and the colonization of land. New Phytologist. doi:[10.1111/nph.16997](https://doi.org/10.1111/nph.16997).
